@@ -176,7 +176,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Play for 10 minutes — 80 points"
+                        android:text="Play for 10 minutes — 160 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -203,7 +203,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Reach Level 5 — 100 points"
+                        android:text="Reach Level 5 — 170 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -230,7 +230,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Complete 20 levels — 90 points"
+                        android:text="Complete 20 levels — 170 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -257,7 +257,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Play for 15 minutes — 100 points"
+                        android:text="Play for 15 minutes — 170 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -293,7 +293,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 5 minutes — 60 points"
+                        android:text="About 5 minutes — 150 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -320,7 +320,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 7 minutes — 65 points"
+                        android:text="About 7 minutes — 160 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -347,7 +347,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 6 minutes — 55 points"
+                        android:text="About 6 minutes — 140 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -374,7 +374,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 8 minutes — 65 points"
+                        android:text="About 8 minutes — 160 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -389,7 +389,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="16dp"
-                    android:text="Demo tasks only. Completing all 8 tasks earns 615 points, enough for the $5 reward."
+                    android:text="Demo tasks only. Completing all 8 tasks earns 1280 points, enough for the $5 reward."
                     android:textColor="@color/text_muted"
                     android:textSize="13sp" />
             </LinearLayout>
