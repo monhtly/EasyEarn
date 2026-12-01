@@ -22,16 +22,21 @@ import kotlin.math.min
  * survey, and no real money behind any of this.
  *
  * REAL PAYOUTS ARE NOT WIRED UP: the Redeem button only records a demo
- * redemption and deducts 5000 points locally. No real Virtual Visa card
+ * redemption and deducts 500 points locally. No real Virtual Visa card
  * is issued. A real version would need:
- *   1. A survey/games offerwall provider (e.g. Pollfish, AdGem) that pays
- *      the app owner per completed survey/game, and
+ *   1. A survey/games offerwall provider (e.g. CPX Research, Pollfish,
+ *      AdGem) that pays the app owner per completed survey/game, and
  *   2. A Visa payout provider (e.g. Tremendous, Tango) plus funding to
  *      actually buy the $5 Virtual Visa cards.
  * The app alone cannot create real money.
  *
- * Points math: 1000 points = $1, so the $5 reward costs 5000 points.
+ * Points math: 100 points = $1, so the $5 reward costs 500 points.
  * Balance and completed tasks persist in SharedPreferences.
+ *
+ * CPX Research: see CPX_APP_ID below. It is intentionally blank.
+ * No CPX SDK is included and no CPX account or key exists in this
+ * prototype. The publisher must sign up at cpx-research.com with
+ * their OWN email and paste their own App ID in here.
  */
 class MainActivity : AppCompatActivity() {
 
@@ -39,22 +44,29 @@ class MainActivity : AppCompatActivity() {
         private const val PREFS_NAME = "easy_earn_prefs"
         private const val KEY_POINTS = "points"
         private const val KEY_COMPLETED = "completed_tasks"
-        private const val POINTS_PER_DOLLAR = 1000
-        private const val REWARD_POINTS = 5000
+        private const val POINTS_PER_DOLLAR = 100
+        private const val REWARD_POINTS = 500
+
+        // CPX Research placeholder — intentionally blank.
+        // Paste your CPX App ID here after signing up with your own email
+        // at cpx-research.com. Do NOT use anyone else's email or key.
+        // No CPX SDK is added, so the build stays on standard AndroidX only.
+        private const val CPX_APP_ID = ""
     }
 
     private data class TaskDef(val id: String, val buttonId: Int, val points: Int)
 
-    // Demo tasks. Completing all 8 earns 5400 points — just enough for $5.
+    // Demo tasks. Completing all 8 earns 615 points — enough for the
+    // $5 reward (500 points), with 115 points to spare.
     private val tasks = listOf(
-        TaskDef("game_puzzle", R.id.btnGamePuzzle, 700),
-        TaskDef("game_racing", R.id.btnGameRacing, 1000),
-        TaskDef("game_word", R.id.btnGameWord, 800),
-        TaskDef("game_match", R.id.btnGameMatch, 900),
-        TaskDef("survey_shopping", R.id.btnSurveyShopping, 450),
-        TaskDef("survey_gaming", R.id.btnSurveyGaming, 500),
-        TaskDef("survey_food", R.id.btnSurveyFood, 400),
-        TaskDef("survey_tech", R.id.btnSurveyTech, 650)
+        TaskDef("game_puzzle", R.id.btnGamePuzzle, 80),
+        TaskDef("game_racing", R.id.btnGameRacing, 100),
+        TaskDef("game_word", R.id.btnGameWord, 90),
+        TaskDef("game_match", R.id.btnGameMatch, 100),
+        TaskDef("survey_shopping", R.id.btnSurveyShopping, 60),
+        TaskDef("survey_gaming", R.id.btnSurveyGaming, 65),
+        TaskDef("survey_food", R.id.btnSurveyFood, 55),
+        TaskDef("survey_tech", R.id.btnSurveyTech, 65)
     )
 
     private lateinit var prefs: SharedPreferences
@@ -138,12 +150,38 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    /**
+     * CPX Research stub — no real API is called.
+     * Once the publisher has signed up at cpx-research.com with their
+     * own email and pasted their CPX App ID into CPX_APP_ID above,
+     * this is where the real CPX survey wall would be launched.
+     * Until then it just tells the user CPX is not connected yet.
+     */
+    private fun openCpxSurveys() {
+        if (CPX_APP_ID.isBlank()) {
+            Toast.makeText(
+                this,
+                "CPX not connected yet - add your App ID",
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+        // TODO: launch the CPX Research survey wall with CPX_APP_ID.
+        // (Requires adding the CPX SDK and its setup first — not
+        // included here, so the CI build stays green as-is.)
+        Toast.makeText(
+            this,
+            "CPX not connected yet - add your App ID",
+            Toast.LENGTH_SHORT
+        ).show()
+    }
+
     private fun confirmRedeem() {
         if (points < REWARD_POINTS) return
         AlertDialog.Builder(this)
             .setTitle("Redeem Virtual Visa \$5?")
             .setMessage(
-                "This will use 5000 points.\n\n" +
+                "This will use 500 points.\n\n" +
                     "Demo only: no real Visa card will be issued."
             )
             .setPositiveButton("Redeem (demo)") { _, _ ->
