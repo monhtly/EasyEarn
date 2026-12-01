@@ -12,8 +12,8 @@ then redeem them for one reward only — a **Virtual Visa $5**.
 
 ## Points
 
-- **1000 points = $1**
-- **$5 = 5000 points**
+- **100 points = $1**
+- **$5 = 500 points**
 - Home shows your balance, its dollar value, and a progress bar to $5.
 
 ## Tasks (demo only)
@@ -22,16 +22,17 @@ then redeem them for one reward only — a **Virtual Visa $5**.
 
 | Task | Points |
 | --- | --- |
-| Puzzle Game — play 10 min | 700 |
-| Racing Game — reach Level 5 | 1000 |
-| Word Game — complete 20 levels | 800 |
-| Match-3 Game — play 15 min | 900 |
-| Survey: Shopping habits — 5 min | 450 |
-| Survey: Gaming preferences — 7 min | 500 |
-| Survey: Food and drinks — 6 min | 400 |
-| Survey: Phones and tech — 8 min | 650 |
+| Puzzle Game — play 10 min | 80 |
+| Racing Game — reach Level 5 | 100 |
+| Word Game — complete 20 levels | 90 |
+| Match-3 Game — play 15 min | 100 |
+| Survey: Shopping habits — 5 min | 60 |
+| Survey: Gaming preferences — 7 min | 65 |
+| Survey: Food and drinks — 6 min | 55 |
+| Survey: Phones and tech — 8 min | 65 |
 
-Completing all 8 earns 5400 points, just enough for the $5 reward.
+Completing all 8 earns 615 points, enough for the $5 reward (500 points),
+with 115 points to spare.
 Tapping a task simulates completing it (about 1.5 seconds), adds the
 points, and marks it Done. Balance and completed tasks are saved in
 SharedPreferences, so they persist when the app is closed. A Reset button
@@ -39,9 +40,9 @@ on Home clears demo progress.
 
 ## Redeem (demo only)
 
-The only reward in the app is **Virtual Visa $5 for 5000 points**.
-The Redeem button stays locked until you have 5000 points. Redeeming
-deducts 5000 points and shows a demo confirmation.
+The only reward in the app is **Virtual Visa $5 for 500 points**.
+The Redeem button stays locked until you have 500 points. Redeeming
+deducts 500 points and shows a demo confirmation.
 
 **No real payout is wired up, and no real Visa card is issued by this
 prototype.** The note on the Redeem screen says the same thing.
@@ -63,6 +64,27 @@ all three of these, and none of them is in this prototype:
    If it does not, every redemption loses money.
 
 Until those are set up and funded, this stays a demo with mock tasks.
+
+## CPX Research
+
+CPX Research is one option for the offerwall in step 1 above (real
+surveys that pay the app owner per completion).
+
+- The publisher must sign up at **cpx-research.com with their OWN
+  email** — not Muse's email, and not anyone else's. Payouts, tax,
+  and app ownership must be in the publisher's name.
+- After signing up, the publisher gets a CPX App ID / API key from
+  their CPX dashboard.
+- Paste that App ID into `CPX_APP_ID` in
+  `app/src/main/java/com/sans/easyearn/MainActivity.kt` (it is
+  currently `""`, blank on purpose). The stub function
+  `openCpxSurveys()` in the same file shows "CPX not connected yet -
+  add your App ID" until an App ID is set.
+- No CPX key is in this repo, no CPX account was created for it, and
+  no CPX SDK dependency is added — the build stays on standard
+  AndroidX only, so the CI build still goes green as-is. Adding the
+  real CPX SDK is a separate step, after the publisher has their
+  own CPX account.
 
 ## Build
 
