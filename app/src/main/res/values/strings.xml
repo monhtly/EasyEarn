@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Easy Earn</string>
+    <string name="tagline">Play games. Do surveys. Earn points.</string>
+    <string name="rate_note">1000 points = $1.00 — $5.00 = 5000 points</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_redeem">Redeem</string>
+    <string name="your_balance">Your balance</string>
+    <string name="progress_to_reward">Progress to $5 reward</string>
+    <string name="reset_demo">Reset demo progress</string>
+    <string name="play_games">Play Games</string>
+    <string name="surveys">Surveys</string>
+    <string name="redeem_title">Redeem</string>
+    <string name="demo_note">Demo - real payouts need an offerwall provider and funding. No real money or Visa card is issued by this prototype.</string>
+</resources>
