@@ -22,17 +22,18 @@ then redeem them for one reward only — a **Virtual Visa $5**.
 
 | Task | Points |
 | --- | --- |
-| Puzzle Game — play 10 min | 80 |
-| Racing Game — reach Level 5 | 100 |
-| Word Game — complete 20 levels | 90 |
-| Match-3 Game — play 15 min | 100 |
-| Survey: Shopping habits — 5 min | 60 |
-| Survey: Gaming preferences — 7 min | 65 |
-| Survey: Food and drinks — 6 min | 55 |
-| Survey: Phones and tech — 8 min | 65 |
+| Puzzle Game — play 10 min | 160 |
+| Racing Game — reach Level 5 | 170 |
+| Word Game — complete 20 levels | 170 |
+| Match-3 Game — play 15 min | 170 |
+| Survey: Shopping habits — 5 min | 150 |
+| Survey: Gaming preferences — 7 min | 160 |
+| Survey: Food and drinks — 6 min | 140 |
+| Survey: Phones and tech — 8 min | 160 |
 
-Completing all 8 earns 615 points, enough for the $5 reward (500 points),
-with 115 points to spare.
+Completing all 8 earns 1280 points, enough for the $5 reward (500 points),
+with 780 points to spare. The top 3 tasks earn 510 points, so 3 tasks
+can unlock the $5 reward, and any 4 tasks definitely do.
 Tapping a task simulates completing it (about 1.5 seconds), adds the
 points, and marks it Done. Balance and completed tasks are saved in
 SharedPreferences, so they persist when the app is closed. A Reset button
