@@ -56,17 +56,18 @@ class MainActivity : AppCompatActivity() {
 
     private data class TaskDef(val id: String, val buttonId: Int, val points: Int)
 
-    // Demo tasks. Completing all 8 earns 615 points — enough for the
-    // $5 reward (500 points), with 115 points to spare.
+    // Demo tasks. Completing all 8 earns 1280 points — enough for the
+    // $5 reward (500 points), with 780 points to spare.
+    // Top 3 tasks earn 510 points, so 3 tasks can unlock the reward.
     private val tasks = listOf(
-        TaskDef("game_puzzle", R.id.btnGamePuzzle, 80),
-        TaskDef("game_racing", R.id.btnGameRacing, 100),
-        TaskDef("game_word", R.id.btnGameWord, 90),
-        TaskDef("game_match", R.id.btnGameMatch, 100),
-        TaskDef("survey_shopping", R.id.btnSurveyShopping, 60),
-        TaskDef("survey_gaming", R.id.btnSurveyGaming, 65),
-        TaskDef("survey_food", R.id.btnSurveyFood, 55),
-        TaskDef("survey_tech", R.id.btnSurveyTech, 65)
+        TaskDef("game_puzzle", R.id.btnGamePuzzle, 160),
+        TaskDef("game_racing", R.id.btnGameRacing, 170),
+        TaskDef("game_word", R.id.btnGameWord, 170),
+        TaskDef("game_match", R.id.btnGameMatch, 170),
+        TaskDef("survey_shopping", R.id.btnSurveyShopping, 150),
+        TaskDef("survey_gaming", R.id.btnSurveyGaming, 160),
+        TaskDef("survey_food", R.id.btnSurveyFood, 140),
+        TaskDef("survey_tech", R.id.btnSurveyTech, 160)
     )
 
     private lateinit var prefs: SharedPreferences
