@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Easy Earn</string>
     <string name="tagline">Play games. Do surveys. Earn points.</string>
-    <string name="rate_note">1000 points = $1.00 — $5.00 = 5000 points</string>
+    <string name="rate_note">100 points = $1.00 — $5.00 = 500 points</string>
     <string name="nav_home">Home</string>
     <string name="nav_tasks">Tasks</string>
     <string name="nav_redeem">Redeem</string>
