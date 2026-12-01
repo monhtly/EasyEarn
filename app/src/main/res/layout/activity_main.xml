@@ -116,7 +116,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:max="5000"
+                    android:max="500"
                     android:progress="0" />
 
                 <TextView
@@ -124,7 +124,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="0 / 5000 points to $5"
+                    android:text="0 / 500 points to $5"
                     android:textColor="@color/text_muted"
                     android:textSize="14sp" />
 
@@ -132,7 +132,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="24dp"
-                    android:text="Only reward: Virtual Visa $5 (5000 points)"
+                    android:text="Only reward: Virtual Visa $5 (500 points)"
                     android:textColor="@color/text_dark"
                     android:textSize="14sp" />
 
@@ -176,7 +176,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Play for 10 minutes — 700 points"
+                        android:text="Play for 10 minutes — 80 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -203,7 +203,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Reach Level 5 — 1000 points"
+                        android:text="Reach Level 5 — 100 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -230,7 +230,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Complete 20 levels — 800 points"
+                        android:text="Complete 20 levels — 90 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -257,7 +257,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Play for 15 minutes — 900 points"
+                        android:text="Play for 15 minutes — 100 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -293,7 +293,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 5 minutes — 450 points"
+                        android:text="About 5 minutes — 60 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -320,7 +320,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 7 minutes — 500 points"
+                        android:text="About 7 minutes — 65 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -347,7 +347,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 6 minutes — 400 points"
+                        android:text="About 6 minutes — 55 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -374,7 +374,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="About 8 minutes — 650 points"
+                        android:text="About 8 minutes — 65 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <Button
@@ -389,7 +389,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="16dp"
-                    android:text="Demo tasks only. Completing all 8 tasks earns 5400 points, enough for the $5 reward."
+                    android:text="Demo tasks only. Completing all 8 tasks earns 615 points, enough for the $5 reward."
                     android:textColor="@color/text_muted"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -427,7 +427,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
-                        android:text="5000 points"
+                        android:text="500 points"
                         android:textColor="@color/text_muted"
                         android:textSize="14sp" />
                     <TextView
